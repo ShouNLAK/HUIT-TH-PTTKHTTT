@@ -10455,6 +10455,34 @@
 							sequence   	"2.1.2.1"
 							ordinal    	6
 							quidu      	"000000000000"
+							creation   	FALSE)))
+					    (object Link
+						quid       	"5847895502D4"
+						supplier   	"$UNNAMED$116"
+						quidu      	"5847825F0093"
+						messages   	(list Messages
+						    (object Message "thongBao( )"
+							quid       	"5847895502D5"
+							frequency  	"Aperiodic"
+							synchronization 	"Simple"
+							dir        	"FromClientToSupplier"
+							sequence   	"2.1.2.1.1.1.2.1.2.4.1.1.1"
+							ordinal    	20
+							quidu      	"58477AFE022B"
+							creation   	FALSE)))
+					    (object Link
+						quid       	"5847896602AC"
+						supplier   	"$UNNAMED$114"
+						quidu      	"5847824402F4"
+						messages   	(list Messages
+						    (object Message "Thong bao so du moi"
+							quid       	"5847896602AD"
+							frequency  	"Aperiodic"
+							synchronization 	"Return"
+							dir        	"FromClientToSupplier"
+							sequence   	"2.1.2.1.1.1.2.1.2.4.1.1.1.1"
+							ordinal    	21
+							quidu      	"000000000000"
 							creation   	FALSE))))
 					class      	"Logical View::ThietKeMayATM::So do ba lop::GiaoDichGD"
 					quidu      	"58477A5300EE"
@@ -10463,6 +10491,21 @@
 					multi      	FALSE)
 				    (object Object "$UNNAMED$118"
 					quid       	"5847827B03CC"
+					collaborators 	(list link_list
+					    (object Link
+						quid       	"5847894B0044"
+						supplier   	"$UNNAMED$116"
+						quidu      	"5847825F0093"
+						messages   	(list Messages
+						    (object Message "inHoaDon( )"
+							quid       	"5847894B0045"
+							frequency  	"Aperiodic"
+							synchronization 	"Return"
+							dir        	"FromClientToSupplier"
+							sequence   	"2.1.2.1.1.1.2.1.2.4.1.1"
+							ordinal    	19
+							quidu      	"58477B01037B"
+							creation   	FALSE))))
 					class      	"Logical View::ThietKeMayATM::So do ba lop::TaiKhoanGD"
 					quidu      	"58477A5D016E"
 					persistence 	"Transient"
@@ -10490,14 +10533,14 @@
 						supplier   	"$UNNAMED$118"
 						quidu      	"5847827B03CC"
 						messages   	(list Messages
-						    (object Message ""
+						    (object Message "hienThi( )"
 							quid       	"584788FC00E4"
 							frequency  	"Aperiodic"
 							synchronization 	"Return"
 							dir        	"FromClientToSupplier"
 							sequence   	"2.1.2.1.1.1.2.1.2.4.1"
 							ordinal    	18
-							quidu      	"000000000000"
+							quidu      	"58477B6F010C"
 							creation   	FALSE))))
 					class      	"Logical View::ThietKeMayATM::So do tuan tu::DieuKienGiaoDich"
 					quidu      	"58477E540346"
@@ -12075,10 +12118,10 @@
 				mechanism_ref 	@403
 				quid       	"584780E5038E"
 				title      	"Gui tien"
-				zoom       	100
+				zoom       	90
 				max_height 	28350
 				max_width  	21600
-				origin_x   	2474
+				origin_x   	2475
 				origin_y   	0
 				items      	(list diagram_item_list
 				    (object InterObjView "$UNNAMED$114" @487
@@ -12106,7 +12149,7 @@
 					fill_color 	13434879
 					quidu      	"5847824402F4"
 					width      	300
-					height     	2372
+					height     	2724
 					icon_height 	150
 					icon_width 	108
 					icon_y_offset 	0
@@ -12122,8 +12165,8 @@
 					    location   	(176, 640)
 					    line_color 	3342489
 					    InterObjView 	@487
-					    height     	90
-					    y_coord    	0
+					    height     	2188
+					    y_coord    	2098
 					    Nested     	FALSE)
 					Focus_Of_Control 	(object Focus_Of_Control "" @490
 					    location   	(176, 880)
@@ -12131,8 +12174,15 @@
 					    InterObjView 	@487
 					    height     	90
 					    y_coord    	0
-					    Nested     	FALSE))
-				    (object InterObjView "$UNNAMED$115" @491
+					    Nested     	TRUE)
+					Focus_Of_Control 	(object Focus_Of_Control "" @491
+					    location   	(176, 2768)
+					    line_color 	3342489
+					    InterObjView 	@487
+					    height     	90
+					    y_coord    	0
+					    Nested     	TRUE))
+				    (object InterObjView "$UNNAMED$115" @492
 					location   	(544, 224)
 					font       	(object Font
 					    size       	10
@@ -12144,7 +12194,7 @@
 					    color      	0
 					    default_color 	TRUE)
 					label      	(object ItemLabel
-					    Parent_View 	@491
+					    Parent_View 	@492
 					    location   	(544, 250)
 					    anchor_loc 	1
 					    nlines     	2
@@ -12157,33 +12207,33 @@
 					fill_color 	13434879
 					quidu      	"5847825901FD"
 					width      	300
-					height     	2372
+					height     	2724
 					icon_height 	141
 					icon_width 	217
 					icon_y_offset 	0
 					annotation 	1
-					Focus_Of_Control 	(object Focus_Of_Control "" @492
+					Focus_Of_Control 	(object Focus_Of_Control "" @493
 					    location   	(544, 368)
 					    line_color 	3342489
-					    InterObjView 	@491
-					    height     	195
-					    y_coord    	105
-					    Nested     	FALSE)
-					Focus_Of_Control 	(object Focus_Of_Control "" @493
-					    location   	(544, 640)
-					    line_color 	3342489
-					    InterObjView 	@491
+					    InterObjView 	@492
 					    height     	195
 					    y_coord    	105
 					    Nested     	FALSE)
 					Focus_Of_Control 	(object Focus_Of_Control "" @494
+					    location   	(544, 640)
+					    line_color 	3342489
+					    InterObjView 	@492
+					    height     	195
+					    y_coord    	105
+					    Nested     	FALSE)
+					Focus_Of_Control 	(object Focus_Of_Control "" @495
 					    location   	(544, 768)
 					    line_color 	3342489
-					    InterObjView 	@491
+					    InterObjView 	@492
 					    height     	302
 					    y_coord    	212
 					    Nested     	TRUE))
-				    (object InterObjView "$UNNAMED$118" @495
+				    (object InterObjView "$UNNAMED$118" @496
 					location   	(1328, 224)
 					font       	(object Font
 					    size       	10
@@ -12195,7 +12245,7 @@
 					    color      	0
 					    default_color 	TRUE)
 					label      	(object ItemLabel
-					    Parent_View 	@495
+					    Parent_View 	@496
 					    location   	(1328, 250)
 					    anchor_loc 	1
 					    nlines     	2
@@ -12208,19 +12258,19 @@
 					fill_color 	13434879
 					quidu      	"5847827B03CC"
 					width      	300
-					height     	2372
+					height     	2724
 					icon_height 	141
 					icon_width 	217
 					icon_y_offset 	0
 					annotation 	1
-					Focus_Of_Control 	(object Focus_Of_Control "" @496
-					    location   	(1328, 2416)
+					Focus_Of_Control 	(object Focus_Of_Control "" @497
+					    location   	(1328, 2432)
 					    line_color 	3342489
-					    InterObjView 	@495
-					    height     	90
-					    y_coord    	0
+					    InterObjView 	@496
+					    height     	105
+					    y_coord    	15
 					    Nested     	FALSE))
-				    (object InterObjView "$UNNAMED$116" @497
+				    (object InterObjView "$UNNAMED$116" @498
 					location   	(960, 240)
 					font       	(object Font
 					    size       	10
@@ -12232,7 +12282,7 @@
 					    color      	0
 					    default_color 	TRUE)
 					label      	(object ItemLabel
-					    Parent_View 	@497
+					    Parent_View 	@498
 					    location   	(960, 266)
 					    anchor_loc 	1
 					    nlines     	2
@@ -12245,26 +12295,40 @@
 					fill_color 	13434879
 					quidu      	"5847825F0093"
 					width      	300
-					height     	2356
+					height     	2708
 					icon_height 	141
 					icon_width 	217
 					icon_y_offset 	0
 					annotation 	1
-					Focus_Of_Control 	(object Focus_Of_Control "" @498
+					Focus_Of_Control 	(object Focus_Of_Control "" @499
 					    location   	(960, 480)
 					    line_color 	3342489
-					    InterObjView 	@497
+					    InterObjView 	@498
 					    height     	90
 					    y_coord    	0
 					    Nested     	FALSE)
-					Focus_Of_Control 	(object Focus_Of_Control "" @499
+					Focus_Of_Control 	(object Focus_Of_Control "" @500
 					    location   	(960, 976)
 					    line_color 	3342489
-					    InterObjView 	@497
-					    height     	199
-					    y_coord    	109
-					    Nested     	FALSE))
-				    (object InterObjView "$UNNAMED$117" @500
+					    InterObjView 	@498
+					    height     	1736
+					    y_coord    	1646
+					    Nested     	FALSE)
+					Focus_Of_Control 	(object Focus_Of_Control "" @501
+					    location   	(960, 2544)
+					    line_color 	3342489
+					    InterObjView 	@498
+					    height     	188
+					    y_coord    	98
+					    Nested     	TRUE)
+					Focus_Of_Control 	(object Focus_Of_Control "" @502
+					    location   	(960, 2672)
+					    line_color 	3342489
+					    InterObjView 	@498
+					    height     	100
+					    y_coord    	10
+					    Nested     	TRUE))
+				    (object InterObjView "$UNNAMED$117" @503
 					location   	(1840, 240)
 					font       	(object Font
 					    size       	10
@@ -12276,7 +12340,7 @@
 					    color      	0
 					    default_color 	TRUE)
 					label      	(object ItemLabel
-					    Parent_View 	@500
+					    Parent_View 	@503
 					    location   	(1840, 265)
 					    anchor_loc 	1
 					    nlines     	2
@@ -12289,26 +12353,26 @@
 					fill_color 	13434879
 					quidu      	"584783DA03C4"
 					width      	300
-					height     	2356
+					height     	2708
 					icon_height 	152
 					icon_width 	145
 					icon_y_offset 	0
 					annotation 	1
-					Focus_Of_Control 	(object Focus_Of_Control "" @501
+					Focus_Of_Control 	(object Focus_Of_Control "" @504
 					    location   	(1840, 1088)
 					    line_color 	3342489
-					    InterObjView 	@500
-					    height     	192
-					    y_coord    	102
+					    InterObjView 	@503
+					    height     	1368
+					    y_coord    	1278
 					    Nested     	FALSE)
-					Focus_Of_Control 	(object Focus_Of_Control "" @502
+					Focus_Of_Control 	(object Focus_Of_Control "" @505
 					    location   	(1840, 2320)
 					    line_color 	3342489
-					    InterObjView 	@500
-					    height     	97
-					    y_coord    	7
-					    Nested     	FALSE))
-				    (object InterObjView "$UNNAMED$120" @503
+					    InterObjView 	@503
+					    height     	202
+					    y_coord    	112
+					    Nested     	TRUE))
+				    (object InterObjView "$UNNAMED$120" @506
 					location   	(3376, 224)
 					font       	(object Font
 					    size       	10
@@ -12320,7 +12384,7 @@
 					    color      	0
 					    default_color 	TRUE)
 					label      	(object ItemLabel
-					    Parent_View 	@503
+					    Parent_View 	@506
 					    location   	(3376, 224)
 					    fill_color 	13434879
 					    anchor_loc 	1
@@ -12333,33 +12397,33 @@
 					fill_color 	13434879
 					quidu      	"5847849C006C"
 					width      	300
-					height     	2372
+					height     	2724
 					icon_height 	0
 					icon_width 	0
 					icon_y_offset 	0
 					annotation 	1
-					Focus_Of_Control 	(object Focus_Of_Control "" @504
+					Focus_Of_Control 	(object Focus_Of_Control "" @507
 					    location   	(3376, 1296)
 					    line_color 	3342489
-					    InterObjView 	@503
+					    InterObjView 	@506
 					    height     	256
 					    y_coord    	166
 					    Nested     	FALSE)
-					Focus_Of_Control 	(object Focus_Of_Control "" @505
+					Focus_Of_Control 	(object Focus_Of_Control "" @508
 					    location   	(3376, 1760)
 					    line_color 	3342489
-					    InterObjView 	@503
+					    InterObjView 	@506
 					    height     	90
 					    y_coord    	0
 					    Nested     	FALSE)
-					Focus_Of_Control 	(object Focus_Of_Control "" @506
+					Focus_Of_Control 	(object Focus_Of_Control "" @509
 					    location   	(3376, 2208)
 					    line_color 	3342489
-					    InterObjView 	@503
+					    InterObjView 	@506
 					    height     	90
 					    y_coord    	0
 					    Nested     	FALSE))
-				    (object InterObjView "$UNNAMED$119" @507
+				    (object InterObjView "$UNNAMED$119" @510
 					location   	(2256, 224)
 					font       	(object Font
 					    size       	10
@@ -12371,7 +12435,7 @@
 					    color      	0
 					    default_color 	TRUE)
 					label      	(object ItemLabel
-					    Parent_View 	@507
+					    Parent_View 	@510
 					    location   	(2256, 224)
 					    fill_color 	13434879
 					    anchor_loc 	1
@@ -12384,26 +12448,26 @@
 					fill_color 	13434879
 					quidu      	"5847848602CC"
 					width      	300
-					height     	2372
+					height     	2724
 					icon_height 	0
 					icon_width 	0
 					icon_y_offset 	0
 					annotation 	1
-					Focus_Of_Control 	(object Focus_Of_Control "" @508
+					Focus_Of_Control 	(object Focus_Of_Control "" @511
 					    location   	(2256, 1184)
 					    line_color 	3342489
-					    InterObjView 	@507
+					    InterObjView 	@510
 					    height     	662
 					    y_coord    	572
 					    Nested     	FALSE)
-					Focus_Of_Control 	(object Focus_Of_Control "" @509
+					Focus_Of_Control 	(object Focus_Of_Control "" @512
 					    location   	(2256, 1552)
 					    line_color 	3342489
-					    InterObjView 	@507
+					    InterObjView 	@510
 					    height     	195
 					    y_coord    	105
 					    Nested     	TRUE))
-				    (object InterObjView "$UNNAMED$121" @510
+				    (object InterObjView "$UNNAMED$121" @513
 					location   	(2640, 224)
 					font       	(object Font
 					    size       	10
@@ -12415,7 +12479,7 @@
 					    color      	0
 					    default_color 	TRUE)
 					label      	(object ItemLabel
-					    Parent_View 	@510
+					    Parent_View 	@513
 					    location   	(2640, 224)
 					    fill_color 	13434879
 					    anchor_loc 	1
@@ -12428,33 +12492,33 @@
 					fill_color 	13434879
 					quidu      	"584784890326"
 					width      	300
-					height     	2372
+					height     	2724
 					icon_height 	0
 					icon_width 	0
 					icon_y_offset 	0
 					annotation 	1
-					Focus_Of_Control 	(object Focus_Of_Control "" @511
+					Focus_Of_Control 	(object Focus_Of_Control "" @514
 					    location   	(2640, 1408)
 					    line_color 	3342489
-					    InterObjView 	@510
+					    InterObjView 	@513
 					    height     	90
 					    y_coord    	0
 					    Nested     	FALSE)
-					Focus_Of_Control 	(object Focus_Of_Control "" @512
+					Focus_Of_Control 	(object Focus_Of_Control "" @515
 					    location   	(2640, 1664)
 					    line_color 	3342489
-					    InterObjView 	@510
+					    InterObjView 	@513
 					    height     	293
 					    y_coord    	203
 					    Nested     	FALSE)
-					Focus_Of_Control 	(object Focus_Of_Control "" @513
+					Focus_Of_Control 	(object Focus_Of_Control "" @516
 					    location   	(2640, 1888)
 					    line_color 	3342489
-					    InterObjView 	@510
+					    InterObjView 	@513
 					    height     	424
 					    y_coord    	334
 					    Nested     	TRUE))
-				    (object InterObjView "$UNNAMED$122" @514
+				    (object InterObjView "$UNNAMED$122" @517
 					location   	(3008, 224)
 					font       	(object Font
 					    size       	10
@@ -12466,7 +12530,7 @@
 					    color      	0
 					    default_color 	TRUE)
 					label      	(object ItemLabel
-					    Parent_View 	@514
+					    Parent_View 	@517
 					    location   	(3008, 224)
 					    fill_color 	13434879
 					    anchor_loc 	1
@@ -12479,26 +12543,26 @@
 					fill_color 	13434879
 					quidu      	"58478497000C"
 					width      	300
-					height     	2372
+					height     	2724
 					icon_height 	0
 					icon_width 	0
 					icon_y_offset 	0
 					annotation 	1
-					Focus_Of_Control 	(object Focus_Of_Control "" @515
+					Focus_Of_Control 	(object Focus_Of_Control "" @518
 					    location   	(3008, 2000)
 					    line_color 	3342489
-					    InterObjView 	@514
+					    InterObjView 	@517
 					    height     	156
 					    y_coord    	66
 					    Nested     	FALSE)
-					Focus_Of_Control 	(object Focus_Of_Control "" @516
+					Focus_Of_Control 	(object Focus_Of_Control "" @519
 					    location   	(3008, 2096)
 					    line_color 	3342489
-					    InterObjView 	@514
+					    InterObjView 	@517
 					    height     	90
 					    y_coord    	0
 					    Nested     	TRUE))
-				    (object InterMessView "Nhan nut gui tien" @517
+				    (object InterMessView "Nhan nut gui tien" @520
 					location   	(16, 368)
 					font       	(object Font
 					    size       	10
@@ -12509,8 +12573,8 @@
 					    strike     	FALSE
 					    color      	0
 					    default_color 	TRUE)
-					label      	(object SegLabel @518
-					    Parent_View 	@517
+					label      	(object SegLabel @521
+					    Parent_View 	@520
 					    location   	(359, 324)
 					    font       	(object Font
 						size       	10
@@ -12524,7 +12588,7 @@
 					    quidu      	"584785750144"
 					    anchor_loc 	1
 					    nlines     	1
-					    max_width  	304
+					    max_width  	316
 					    justify    	0
 					    label      	"Nhan nut gui tien"
 					    pctDist    	0.500000
@@ -12532,13 +12596,13 @@
 					    orientation 	0)
 					line_color 	3342489
 					client     	@487
-					supplier   	@491
+					supplier   	@492
 					Focus_Src  	@488
-					Focus_Entry 	@492
+					Focus_Entry 	@493
 					origin     	(191, 368)
 					terminus   	(528, 368)
 					ordinal    	0)
-				    (object InterMessView "HienThi(\"Gui\")" @519
+				    (object InterMessView "HienThi(\"Gui\")" @522
 					location   	(16, 473)
 					font       	(object Font
 					    size       	10
@@ -12549,8 +12613,8 @@
 					    strike     	FALSE
 					    color      	0
 					    default_color 	TRUE)
-					label      	(object SegLabel @520
-					    Parent_View 	@519
+					label      	(object SegLabel @523
+					    Parent_View 	@522
 					    location   	(751, 429)
 					    font       	(object Font
 						size       	10
@@ -12564,7 +12628,7 @@
 					    quidu      	"5847859700BC"
 					    anchor_loc 	1
 					    nlines     	1
-					    max_width  	254
+					    max_width  	264
 					    justify    	0
 					    label      	
 |HienThi("Gui")
@@ -12573,14 +12637,14 @@
 					    height     	45
 					    orientation 	0)
 					line_color 	3342489
-					client     	@491
-					supplier   	@497
-					Focus_Src  	@492
-					Focus_Entry 	@498
+					client     	@492
+					supplier   	@498
+					Focus_Src  	@493
+					Focus_Entry 	@499
 					origin     	(559, 473)
 					terminus   	(944, 473)
 					ordinal    	1)
-				    (object InterMessView "Gui tien vao ATM" @521
+				    (object InterMessView "Gui tien vao ATM" @524
 					location   	(16, 640)
 					font       	(object Font
 					    size       	10
@@ -12591,8 +12655,8 @@
 					    strike     	FALSE
 					    color      	0
 					    default_color 	TRUE)
-					label      	(object SegLabel @522
-					    Parent_View 	@521
+					label      	(object SegLabel @525
+					    Parent_View 	@524
 					    location   	(359, 596)
 					    font       	(object Font
 						size       	10
@@ -12614,13 +12678,13 @@
 					    orientation 	0)
 					line_color 	3342489
 					client     	@487
-					supplier   	@491
+					supplier   	@492
 					Focus_Src  	@489
-					Focus_Entry 	@493
+					Focus_Entry 	@494
 					origin     	(191, 640)
 					terminus   	(528, 640)
 					ordinal    	2)
-				    (object SelfMessView "Kiem dem" @523
+				    (object SelfMessView "Kiem dem" @526
 					location   	(16, 745)
 					font       	(object Font
 					    size       	10
@@ -12631,8 +12695,8 @@
 					    strike     	FALSE
 					    color      	0
 					    default_color 	TRUE)
-					label      	(object SegLabel @524
-					    Parent_View 	@523
+					label      	(object SegLabel @527
+					    Parent_View 	@526
 					    location   	(635, 701)
 					    font       	(object Font
 						size       	10
@@ -12646,21 +12710,21 @@
 					    quidu      	"584786C803D7"
 					    anchor_loc 	1
 					    nlines     	1
-					    max_width  	191
+					    max_width  	195
 					    justify    	0
 					    label      	"Kiem dem"
 					    pctDist    	0.500000
 					    height     	45
 					    orientation 	0)
 					line_color 	3342489
-					client     	@491
-					supplier   	@491
-					Focus_Src  	@493
-					Focus_Entry 	@494
+					client     	@492
+					supplier   	@492
+					Focus_Src  	@494
+					Focus_Entry 	@495
 					origin     	(560, 745)
 					terminus   	(710, 745)
 					ordinal    	3)
-				    (object InterMessView "[Loi] Nha tien" @525
+				    (object InterMessView "[Loi] Nha tien" @528
 					location   	(16, 875)
 					font       	(object Font
 					    size       	10
@@ -12671,8 +12735,8 @@
 					    strike     	FALSE
 					    color      	0
 					    default_color 	TRUE)
-					label      	(object SegLabel @526
-					    Parent_View 	@525
+					label      	(object SegLabel @529
+					    Parent_View 	@528
 					    location   	(360, 831)
 					    font       	(object Font
 						size       	10
@@ -12686,21 +12750,21 @@
 					    quidu      	"584786D00174"
 					    anchor_loc 	1
 					    nlines     	1
-					    max_width  	241
+					    max_width  	247
 					    justify    	0
 					    label      	"[Loi] Nha tien"
 					    pctDist    	0.500000
 					    height     	45
 					    orientation 	1)
 					line_color 	3342489
-					client     	@491
+					client     	@492
 					supplier   	@487
-					Focus_Src  	@494
+					Focus_Src  	@495
 					Focus_Entry 	@490
 					origin     	(528, 875)
 					terminus   	(192, 875)
 					ordinal    	4)
-				    (object InterMessView "[Khong loi] Tiep nhan" @527
+				    (object InterMessView "[Khong loi] Tiep nhan" @530
 					location   	(16, 980)
 					font       	(object Font
 					    size       	10
@@ -12711,8 +12775,8 @@
 					    strike     	FALSE
 					    color      	0
 					    default_color 	TRUE)
-					label      	(object SegLabel @528
-					    Parent_View 	@527
+					label      	(object SegLabel @531
+					    Parent_View 	@530
 					    location   	(751, 936)
 					    font       	(object Font
 						size       	10
@@ -12726,21 +12790,21 @@
 					    quidu      	"584786FE0163"
 					    anchor_loc 	1
 					    nlines     	1
-					    max_width  	376
+					    max_width  	396
 					    justify    	0
 					    label      	"[Khong loi] Tiep nhan"
 					    pctDist    	0.500000
 					    height     	45
 					    orientation 	0)
 					line_color 	3342489
-					client     	@491
-					supplier   	@497
-					Focus_Src  	@494
-					Focus_Entry 	@499
+					client     	@492
+					supplier   	@498
+					Focus_Src  	@495
+					Focus_Entry 	@500
 					origin     	(559, 980)
 					terminus   	(944, 980)
 					ordinal    	5)
-				    (object InterMessView "guiTien()" @529
+				    (object InterMessView "guiTien()" @532
 					location   	(16, 1085)
 					font       	(object Font
 					    size       	10
@@ -12751,8 +12815,8 @@
 					    strike     	FALSE
 					    color      	0
 					    default_color 	TRUE)
-					label      	(object SegLabel @530
-					    Parent_View 	@529
+					label      	(object SegLabel @533
+					    Parent_View 	@532
 					    location   	(1399, 1041)
 					    font       	(object Font
 						size       	10
@@ -12766,21 +12830,21 @@
 					    quidu      	"5847871602C4"
 					    anchor_loc 	1
 					    nlines     	1
-					    max_width  	157
+					    max_width  	167
 					    justify    	0
 					    label      	"guiTien()"
 					    pctDist    	0.500000
 					    height     	45
 					    orientation 	0)
 					line_color 	3342489
-					client     	@497
-					supplier   	@500
-					Focus_Src  	@499
-					Focus_Entry 	@501
+					client     	@498
+					supplier   	@503
+					Focus_Src  	@500
+					Focus_Entry 	@504
 					origin     	(975, 1085)
 					terminus   	(1824, 1085)
 					ordinal    	6)
-				    (object InterMessView "layTTKH( )" @531
+				    (object InterMessView "layTTKH( )" @534
 					location   	(16, 1190)
 					font       	(object Font
 					    size       	10
@@ -12791,8 +12855,8 @@
 					    strike     	FALSE
 					    color      	0
 					    default_color 	TRUE)
-					label      	(object SegLabel @532
-					    Parent_View 	@531
+					label      	(object SegLabel @535
+					    Parent_View 	@534
 					    location   	(2047, 1146)
 					    font       	(object Font
 						size       	10
@@ -12806,21 +12870,21 @@
 					    quidu      	"5847876F020C"
 					    anchor_loc 	1
 					    nlines     	1
-					    max_width  	194
+					    max_width  	195
 					    justify    	0
 					    label      	"layTTKH( )"
 					    pctDist    	0.500000
 					    height     	45
 					    orientation 	0)
 					line_color 	3342489
-					client     	@500
-					supplier   	@507
-					Focus_Src  	@501
-					Focus_Entry 	@508
+					client     	@503
+					supplier   	@510
+					Focus_Src  	@504
+					Focus_Entry 	@511
 					origin     	(1855, 1190)
 					terminus   	(2240, 1190)
 					ordinal    	7)
-				    (object InterMessView "docTaiKhoan( )" @533
+				    (object InterMessView "docTaiKhoan( )" @536
 					location   	(16, 1295)
 					font       	(object Font
 					    size       	10
@@ -12831,8 +12895,8 @@
 					    strike     	FALSE
 					    color      	0
 					    default_color 	TRUE)
-					label      	(object SegLabel @534
-					    Parent_View 	@533
+					label      	(object SegLabel @537
+					    Parent_View 	@536
 					    location   	(2815, 1251)
 					    font       	(object Font
 						size       	10
@@ -12846,21 +12910,21 @@
 					    quidu      	"58478778016D"
 					    anchor_loc 	1
 					    nlines     	1
-					    max_width  	269
+					    max_width  	281
 					    justify    	0
 					    label      	"docTaiKhoan( )"
 					    pctDist    	0.500000
 					    height     	45
 					    orientation 	0)
 					line_color 	3342489
-					client     	@507
-					supplier   	@503
-					Focus_Src  	@508
-					Focus_Entry 	@504
+					client     	@510
+					supplier   	@506
+					Focus_Src  	@511
+					Focus_Entry 	@507
 					origin     	(2271, 1295)
 					terminus   	(3360, 1295)
 					ordinal    	8)
-				    (object InterMessView "capNhatTaiKhoan( )" @535
+				    (object InterMessView "capNhatTaiKhoan( )" @538
 					location   	(16, 1400)
 					font       	(object Font
 					    size       	10
@@ -12871,8 +12935,8 @@
 					    strike     	FALSE
 					    color      	0
 					    default_color 	TRUE)
-					label      	(object SegLabel @536
-					    Parent_View 	@535
+					label      	(object SegLabel @539
+					    Parent_View 	@538
 					    location   	(2928, 1342)
 					    font       	(object Font
 						size       	10
@@ -12886,21 +12950,21 @@
 					    quidu      	"5847883D006D"
 					    anchor_loc 	1
 					    nlines     	1
-					    max_width  	351
+					    max_width  	372
 					    justify    	0
 					    label      	"capNhatTaiKhoan( )"
 					    pctDist    	0.615057
 					    height     	59
 					    orientation 	1)
 					line_color 	3342489
-					client     	@503
-					supplier   	@510
-					Focus_Src  	@504
-					Focus_Entry 	@511
+					client     	@506
+					supplier   	@513
+					Focus_Src  	@507
+					Focus_Entry 	@514
 					origin     	(3360, 1400)
 					terminus   	(2656, 1400)
 					ordinal    	9)
-				    (object InterMessView "layTTKH( )" @537
+				    (object InterMessView "layTTKH( )" @540
 					location   	(16, 1552)
 					font       	(object Font
 					    size       	10
@@ -12911,8 +12975,8 @@
 					    strike     	FALSE
 					    color      	0
 					    default_color 	TRUE)
-					label      	(object SegLabel @538
-					    Parent_View 	@537
+					label      	(object SegLabel @541
+					    Parent_View 	@540
 					    location   	(2816, 1508)
 					    font       	(object Font
 						size       	10
@@ -12926,21 +12990,21 @@
 					    quidu      	"5847884C03BC"
 					    anchor_loc 	1
 					    nlines     	1
-					    max_width  	194
+					    max_width  	195
 					    justify    	0
 					    label      	"layTTKH( )"
 					    pctDist    	0.500000
 					    height     	45
 					    orientation 	1)
 					line_color 	3342489
-					client     	@503
-					supplier   	@507
-					Focus_Src  	@504
-					Focus_Entry 	@509
+					client     	@506
+					supplier   	@510
+					Focus_Src  	@507
+					Focus_Entry 	@512
 					origin     	(3360, 1552)
 					terminus   	(2272, 1552)
 					ordinal    	10)
-				    (object InterMessView "guiTien( )" @539
+				    (object InterMessView "guiTien( )" @542
 					location   	(16, 1657)
 					font       	(object Font
 					    size       	10
@@ -12951,8 +13015,8 @@
 					    strike     	FALSE
 					    color      	0
 					    default_color 	TRUE)
-					label      	(object SegLabel @540
-					    Parent_View 	@539
+					label      	(object SegLabel @543
+					    Parent_View 	@542
 					    location   	(2447, 1613)
 					    font       	(object Font
 						size       	10
@@ -12966,21 +13030,21 @@
 					    quidu      	"5847886E00FC"
 					    anchor_loc 	1
 					    nlines     	1
-					    max_width  	169
+					    max_width  	177
 					    justify    	0
 					    label      	"guiTien( )"
 					    pctDist    	0.500000
 					    height     	45
 					    orientation 	0)
 					line_color 	3342489
-					client     	@507
-					supplier   	@510
-					Focus_Src  	@509
-					Focus_Entry 	@512
+					client     	@510
+					supplier   	@513
+					Focus_Src  	@512
+					Focus_Entry 	@515
 					origin     	(2271, 1657)
 					terminus   	(2624, 1657)
 					ordinal    	11)
-				    (object InterMessView "capNhatTaiKhoan( )" @541
+				    (object InterMessView "capNhatTaiKhoan( )" @544
 					location   	(16, 1762)
 					font       	(object Font
 					    size       	10
@@ -12991,8 +13055,8 @@
 					    strike     	FALSE
 					    color      	0
 					    default_color 	TRUE)
-					label      	(object SegLabel @542
-					    Parent_View 	@541
+					label      	(object SegLabel @545
+					    Parent_View 	@544
 					    location   	(3007, 1718)
 					    font       	(object Font
 						size       	10
@@ -13006,21 +13070,21 @@
 					    quidu      	"5847888300A4"
 					    anchor_loc 	1
 					    nlines     	1
-					    max_width  	351
+					    max_width  	372
 					    justify    	0
 					    label      	"capNhatTaiKhoan( )"
 					    pctDist    	0.500000
 					    height     	45
 					    orientation 	0)
 					line_color 	3342489
-					client     	@510
-					supplier   	@503
-					Focus_Src  	@512
-					Focus_Entry 	@505
+					client     	@513
+					supplier   	@506
+					Focus_Src  	@515
+					Focus_Entry 	@508
 					origin     	(2655, 1762)
 					terminus   	(3360, 1762)
 					ordinal    	12)
-				    (object SelfMessView "taoGiaoTac( )" @543
+				    (object SelfMessView "taoGiaoTac( )" @546
 					location   	(16, 1867)
 					font       	(object Font
 					    size       	10
@@ -13031,8 +13095,8 @@
 					    strike     	FALSE
 					    color      	0
 					    default_color 	TRUE)
-					label      	(object SegLabel @544
-					    Parent_View 	@543
+					label      	(object SegLabel @547
+					    Parent_View 	@546
 					    location   	(2731, 1823)
 					    font       	(object Font
 						size       	10
@@ -13046,21 +13110,21 @@
 					    quidu      	"5847888902E3"
 					    anchor_loc 	1
 					    nlines     	1
-					    max_width  	241
+					    max_width  	247
 					    justify    	0
 					    label      	"taoGiaoTac( )"
 					    pctDist    	0.500000
 					    height     	45
 					    orientation 	0)
 					line_color 	3342489
-					client     	@510
-					supplier   	@510
-					Focus_Src  	@512
-					Focus_Entry 	@513
+					client     	@513
+					supplier   	@513
+					Focus_Src  	@515
+					Focus_Entry 	@516
 					origin     	(2656, 1867)
 					terminus   	(2806, 1867)
 					ordinal    	13)
-				    (object InterMessView "taoMoi( )" @545
+				    (object InterMessView "taoMoi( )" @548
 					location   	(16, 1997)
 					font       	(object Font
 					    size       	10
@@ -13071,8 +13135,8 @@
 					    strike     	FALSE
 					    color      	0
 					    default_color 	TRUE)
-					label      	(object SegLabel @546
-					    Parent_View 	@545
+					label      	(object SegLabel @549
+					    Parent_View 	@548
 					    location   	(2823, 1953)
 					    font       	(object Font
 						size       	10
@@ -13093,14 +13157,14 @@
 					    height     	45
 					    orientation 	0)
 					line_color 	3342489
-					client     	@510
-					supplier   	@514
-					Focus_Src  	@513
-					Focus_Entry 	@515
+					client     	@513
+					supplier   	@517
+					Focus_Src  	@516
+					Focus_Entry 	@518
 					origin     	(2655, 1997)
 					terminus   	(2992, 1997)
 					ordinal    	14)
-				    (object InterMessView "ganThongTin( )" @547
+				    (object InterMessView "ganThongTin( )" @550
 					location   	(16, 2102)
 					font       	(object Font
 					    size       	10
@@ -13111,8 +13175,8 @@
 					    strike     	FALSE
 					    color      	0
 					    default_color 	TRUE)
-					label      	(object SegLabel @548
-					    Parent_View 	@547
+					label      	(object SegLabel @551
+					    Parent_View 	@550
 					    location   	(2823, 2058)
 					    font       	(object Font
 						size       	10
@@ -13126,21 +13190,21 @@
 					    quidu      	"584788990135"
 					    anchor_loc 	1
 					    nlines     	1
-					    max_width  	266
+					    max_width  	285
 					    justify    	0
 					    label      	"ganThongTin( )"
 					    pctDist    	0.500000
 					    height     	45
 					    orientation 	0)
 					line_color 	3342489
-					client     	@510
-					supplier   	@514
-					Focus_Src  	@513
-					Focus_Entry 	@516
+					client     	@513
+					supplier   	@517
+					Focus_Src  	@516
+					Focus_Entry 	@519
 					origin     	(2655, 2102)
 					terminus   	(2992, 2102)
 					ordinal    	15)
-				    (object InterMessView "capNhatTaiKhoan( )" @549
+				    (object InterMessView "capNhatTaiKhoan( )" @552
 					location   	(16, 2207)
 					font       	(object Font
 					    size       	10
@@ -13151,8 +13215,8 @@
 					    strike     	FALSE
 					    color      	0
 					    default_color 	TRUE)
-					label      	(object SegLabel @550
-					    Parent_View 	@549
+					label      	(object SegLabel @553
+					    Parent_View 	@552
 					    location   	(3007, 2163)
 					    font       	(object Font
 						size       	10
@@ -13166,21 +13230,21 @@
 					    quidu      	"5847889E00ED"
 					    anchor_loc 	1
 					    nlines     	1
-					    max_width  	351
+					    max_width  	372
 					    justify    	0
 					    label      	"capNhatTaiKhoan( )"
 					    pctDist    	0.500000
 					    height     	45
 					    orientation 	0)
 					line_color 	3342489
-					client     	@510
-					supplier   	@503
-					Focus_Src  	@513
-					Focus_Entry 	@506
+					client     	@513
+					supplier   	@506
+					Focus_Src  	@516
+					Focus_Entry 	@509
 					origin     	(2655, 2207)
 					terminus   	(3360, 2207)
 					ordinal    	16)
-				    (object InterMessView "Gui tien thanh cong " @551
+				    (object InterMessView "Gui tien thanh cong " @554
 					location   	(16, 2312)
 					font       	(object Font
 					    size       	10
@@ -13191,8 +13255,8 @@
 					    strike     	FALSE
 					    color      	0
 					    default_color 	TRUE)
-					label      	(object SegLabel @552
-					    Parent_View 	@551
+					label      	(object SegLabel @555
+					    Parent_View 	@554
 					    location   	(2240, 2268)
 					    font       	(object Font
 						size       	10
@@ -13206,22 +13270,22 @@
 					    quidu      	"584788BA0315"
 					    anchor_loc 	1
 					    nlines     	1
-					    max_width  	351
+					    max_width  	361
 					    justify    	0
 					    label      	"Gui tien thanh cong"
 					    pctDist    	0.500000
 					    height     	45
 					    orientation 	1)
 					line_color 	3342489
-					client     	@510
-					supplier   	@500
-					Focus_Src  	@513
-					Focus_Entry 	@502
+					client     	@513
+					supplier   	@503
+					Focus_Src  	@516
+					Focus_Entry 	@505
 					origin     	(2624, 2312)
 					terminus   	(1856, 2312)
 					ordinal    	17)
-				    (object InterMessView "" @553
-					location   	(16, 2417)
+				    (object InterMessView "hienThi( )" @556
+					location   	(16, 2432)
 					font       	(object Font
 					    size       	10
 					    face       	"Arial"
@@ -13231,9 +13295,9 @@
 					    strike     	FALSE
 					    color      	0
 					    default_color 	TRUE)
-					label      	(object SegLabel @554
-					    Parent_View 	@553
-					    location   	(1584, 2373)
+					label      	(object SegLabel @557
+					    Parent_View 	@556
+					    location   	(1584, 2388)
 					    font       	(object Font
 						size       	10
 						face       	"Arial"
@@ -13246,20 +13310,140 @@
 					    quidu      	"584788FC00E4"
 					    anchor_loc 	1
 					    nlines     	1
-					    max_width  	450
+					    max_width  	187
 					    justify    	0
-					    label      	""
+					    label      	"hienThi( )"
 					    pctDist    	0.500000
 					    height     	45
 					    orientation 	1)
 					line_color 	3342489
-					client     	@500
-					supplier   	@495
+					client     	@503
+					supplier   	@496
+					Focus_Src  	@505
+					Focus_Entry 	@497
+					origin     	(1824, 2432)
+					terminus   	(1344, 2432)
+					ordinal    	18)
+				    (object InterMessView "inHoaDon( )" @558
+					location   	(16, 2537)
+					font       	(object Font
+					    size       	10
+					    face       	"Arial"
+					    bold       	FALSE
+					    italics    	FALSE
+					    underline  	FALSE
+					    strike     	FALSE
+					    color      	0
+					    default_color 	TRUE)
+					label      	(object SegLabel @559
+					    Parent_View 	@558
+					    location   	(1144, 2493)
+					    font       	(object Font
+						size       	10
+						face       	"Arial"
+						bold       	FALSE
+						italics    	FALSE
+						underline  	FALSE
+						strike     	FALSE
+						color      	0
+						default_color 	TRUE)
+					    quidu      	"5847894B0045"
+					    anchor_loc 	1
+					    nlines     	1
+					    max_width  	239
+					    justify    	0
+					    label      	"inHoaDon( )"
+					    pctDist    	0.500000
+					    height     	45
+					    orientation 	1)
+					line_color 	3342489
+					client     	@496
+					supplier   	@498
+					Focus_Src  	@497
+					Focus_Entry 	@501
+					origin     	(1312, 2537)
+					terminus   	(976, 2537)
+					ordinal    	19)
+				    (object SelfMessView "thongBao( )" @560
+					location   	(16, 2642)
+					font       	(object Font
+					    size       	10
+					    face       	"Arial"
+					    bold       	FALSE
+					    italics    	FALSE
+					    underline  	FALSE
+					    strike     	FALSE
+					    color      	0
+					    default_color 	TRUE)
+					label      	(object SegLabel @561
+					    Parent_View 	@560
+					    location   	(1051, 2598)
+					    font       	(object Font
+						size       	10
+						face       	"Arial"
+						bold       	FALSE
+						italics    	FALSE
+						underline  	FALSE
+						strike     	FALSE
+						color      	0
+						default_color 	TRUE)
+					    quidu      	"5847895502D5"
+					    anchor_loc 	1
+					    nlines     	1
+					    max_width  	229
+					    justify    	0
+					    label      	"thongBao( )"
+					    pctDist    	0.500000
+					    height     	45
+					    orientation 	0)
+					line_color 	3342489
+					client     	@498
+					supplier   	@498
+					Focus_Src  	@501
+					Focus_Entry 	@502
+					origin     	(976, 2642)
+					terminus   	(1126, 2642)
+					ordinal    	20)
+				    (object InterMessView "Thong bao so du moi" @562
+					location   	(16, 2772)
+					font       	(object Font
+					    size       	10
+					    face       	"Arial"
+					    bold       	FALSE
+					    italics    	FALSE
+					    underline  	FALSE
+					    strike     	FALSE
+					    color      	0
+					    default_color 	TRUE)
+					label      	(object SegLabel @563
+					    Parent_View 	@562
+					    location   	(568, 2728)
+					    font       	(object Font
+						size       	10
+						face       	"Arial"
+						bold       	FALSE
+						italics    	FALSE
+						underline  	FALSE
+						strike     	FALSE
+						color      	0
+						default_color 	TRUE)
+					    quidu      	"5847896602AD"
+					    anchor_loc 	1
+					    nlines     	1
+					    max_width  	409
+					    justify    	0
+					    label      	"Thong bao so du moi"
+					    pctDist    	0.500000
+					    height     	45
+					    orientation 	1)
+					line_color 	3342489
+					client     	@498
+					supplier   	@487
 					Focus_Src  	@502
-					Focus_Entry 	@496
-					origin     	(1824, 2417)
-					terminus   	(1344, 2417)
-					ordinal    	18))))))
+					Focus_Entry 	@491
+					origin     	(944, 2772)
+					terminus   	(192, 2772)
+					ordinal    	21))))))
 		logical_presentations 	(list unit_reference_list
 		    (object ClassDiagram "So do phan tich"
 			quid       	"5847749E02B3"
@@ -13270,7 +13454,7 @@
 			origin_x   	0
 			origin_y   	0
 			items      	(list diagram_item_list
-			    (object ClassView "Class" "Logical View::ThietKeMayATM::NganHang" @555
+			    (object ClassView "Class" "Logical View::ThietKeMayATM::NganHang" @564
 				ShowCompartmentStereotypes 	TRUE
 				IncludeAttribute 	TRUE
 				IncludeOperation 	TRUE
@@ -13285,7 +13469,7 @@
 				    color      	0
 				    default_color 	TRUE)
 				label      	(object ItemLabel
-				    Parent_View 	@555
+				    Parent_View 	@564
 				    location   	(849, 102)
 				    fill_color 	13434879
 				    nlines     	1
@@ -13297,7 +13481,7 @@
 				fill_color 	13434879
 				quidu      	"584779CC010D"
 				compartment 	(object Compartment
-				    Parent_View 	@555
+				    Parent_View 	@564
 				    location   	(849, 163)
 				    font       	(object Font
 					size       	10
@@ -13318,7 +13502,7 @@
 				height     	236
 				annotation 	8
 				autoResize 	TRUE)
-			    (object ClassView "Class" "Logical View::ThietKeMayATM::MayATM" @556
+			    (object ClassView "Class" "Logical View::ThietKeMayATM::MayATM" @565
 				ShowCompartmentStereotypes 	TRUE
 				IncludeAttribute 	TRUE
 				IncludeOperation 	TRUE
@@ -13333,7 +13517,7 @@
 				    color      	0
 				    default_color 	TRUE)
 				label      	(object ItemLabel
-				    Parent_View 	@556
+				    Parent_View 	@565
 				    location   	(1346, 313)
 				    fill_color 	13434879
 				    nlines     	1
@@ -13345,7 +13529,7 @@
 				fill_color 	13434879
 				quidu      	"584777390314"
 				compartment 	(object Compartment
-				    Parent_View 	@556
+				    Parent_View 	@565
 				    location   	(1346, 374)
 				    font       	(object Font
 					size       	10
@@ -13366,7 +13550,7 @@
 				height     	486
 				annotation 	8
 				autoResize 	TRUE)
-			    (object AssociationViewNew "$UNNAMED$70" @557
+			    (object AssociationViewNew "$UNNAMED$70" @566
 				location   	(1240, 356)
 				font       	(object Font
 				    size       	10
@@ -13381,31 +13565,31 @@
 				line_color 	3342489
 				quidu      	"584779DF022E"
 				roleview_list 	(list RoleViews
-				    (object RoleView "$UNNAMED$71" @558
-					Parent_View 	@557
+				    (object RoleView "$UNNAMED$71" @567
+					Parent_View 	@566
 					location   	(248, 148)
 					stereotype 	TRUE
 					line_color 	3342489
 					quidu      	"584779E00041"
-					client     	@557
-					supplier   	@556
+					client     	@566
+					supplier   	@565
 					vertices   	(list Points
 					    (1240, 356)
 					    (1336, 414))
 					line_style 	0)
-				    (object RoleView "$UNNAMED$72" @559
-					Parent_View 	@557
+				    (object RoleView "$UNNAMED$72" @568
+					Parent_View 	@566
 					location   	(248, 148)
 					stereotype 	TRUE
 					line_color 	3342489
 					quidu      	"584779E00043"
-					client     	@557
-					supplier   	@555
+					client     	@566
+					supplier   	@564
 					vertices   	(list Points
 					    (1240, 356)
 					    (1144, 299))
 					line_style 	0)))
-			    (object ClassView "Class" "Logical View::ThietKeMayATM::KhachHang" @560
+			    (object ClassView "Class" "Logical View::ThietKeMayATM::KhachHang" @569
 				ShowCompartmentStereotypes 	TRUE
 				IncludeAttribute 	TRUE
 				IncludeOperation 	TRUE
@@ -13420,7 +13604,7 @@
 				    color      	0
 				    default_color 	TRUE)
 				label      	(object ItemLabel
-				    Parent_View 	@560
+				    Parent_View 	@569
 				    location   	(143, 345)
 				    fill_color 	13434879
 				    nlines     	1
@@ -13432,7 +13616,7 @@
 				fill_color 	13434879
 				quidu      	"5847750900B5"
 				compartment 	(object Compartment
-				    Parent_View 	@560
+				    Parent_View 	@569
 				    location   	(143, 406)
 				    font       	(object Font
 					size       	10
@@ -13453,7 +13637,7 @@
 				height     	486
 				annotation 	8
 				autoResize 	TRUE)
-			    (object AssociationViewNew "$UNNAMED$67" @561
+			    (object AssociationViewNew "$UNNAMED$67" @570
 				location   	(720, 367)
 				font       	(object Font
 				    size       	10
@@ -13468,31 +13652,31 @@
 				line_color 	3342489
 				quidu      	"584779DD018B"
 				roleview_list 	(list RoleViews
-				    (object RoleView "$UNNAMED$68" @562
-					Parent_View 	@561
+				    (object RoleView "$UNNAMED$68" @571
+					Parent_View 	@570
 					location   	(-272, 159)
 					stereotype 	TRUE
 					line_color 	3342489
 					quidu      	"584779DD02C9"
-					client     	@561
-					supplier   	@560
+					client     	@570
+					supplier   	@569
 					vertices   	(list Points
 					    (720, 367)
 					    (602, 438))
 					line_style 	0)
-				    (object RoleView "$UNNAMED$69" @563
-					Parent_View 	@561
+				    (object RoleView "$UNNAMED$69" @572
+					Parent_View 	@570
 					location   	(-272, 159)
 					stereotype 	TRUE
 					line_color 	3342489
 					quidu      	"584779DD02CB"
-					client     	@561
-					supplier   	@555
+					client     	@570
+					supplier   	@564
 					vertices   	(list Points
 					    (720, 367)
 					    (839, 297))
 					line_style 	0)))
-			    (object ClassView "Class" "Logical View::ThietKeMayATM::TaiKhoan" @564
+			    (object ClassView "Class" "Logical View::ThietKeMayATM::TaiKhoan" @573
 				ShowCompartmentStereotypes 	TRUE
 				IncludeAttribute 	TRUE
 				IncludeOperation 	TRUE
@@ -13507,7 +13691,7 @@
 				    color      	0
 				    default_color 	TRUE)
 				label      	(object ItemLabel
-				    Parent_View 	@564
+				    Parent_View 	@573
 				    location   	(125, 1079)
 				    fill_color 	13434879
 				    nlines     	1
@@ -13519,7 +13703,7 @@
 				fill_color 	13434879
 				quidu      	"584775580066"
 				compartment 	(object Compartment
-				    Parent_View 	@564
+				    Parent_View 	@573
 				    location   	(125, 1140)
 				    font       	(object Font
 					size       	10
@@ -13540,14 +13724,14 @@
 				height     	586
 				annotation 	8
 				autoResize 	TRUE)
-			    (object AssociationViewNew "$UNNAMED$73" @565
+			    (object AssociationViewNew "$UNNAMED$73" @574
 				location   	(368, 942)
 				stereotype 	TRUE
 				line_color 	3342489
 				quidu      	"584779E303E3"
 				roleview_list 	(list RoleViews
-				    (object RoleView "$UNNAMED$74" @566
-					Parent_View 	@565
+				    (object RoleView "$UNNAMED$74" @575
+					Parent_View 	@574
 					location   	(0, 366)
 					font       	(object Font
 					    size       	10
@@ -13561,14 +13745,14 @@
 					stereotype 	TRUE
 					line_color 	3342489
 					quidu      	"584779E400F9"
-					client     	@565
-					supplier   	@564
+					client     	@574
+					supplier   	@573
 					vertices   	(list Points
 					    (368, 942)
 					    (368, 1066))
 					line_style 	0
-					label      	(object SegLabel @567
-					    Parent_View 	@566
+					label      	(object SegLabel @576
+					    Parent_View 	@575
 					    location   	(392, 1038)
 					    font       	(object Font
 						size       	10
@@ -13588,8 +13772,8 @@
 					    pctDist    	0.774194
 					    height     	24
 					    orientation 	0))
-				    (object RoleView "$UNNAMED$75" @568
-					Parent_View 	@565
+				    (object RoleView "$UNNAMED$75" @577
+					Parent_View 	@574
 					location   	(0, 366)
 					font       	(object Font
 					    size       	10
@@ -13603,14 +13787,14 @@
 					stereotype 	TRUE
 					line_color 	3342489
 					quidu      	"584779E400FB"
-					client     	@565
-					supplier   	@560
+					client     	@574
+					supplier   	@569
 					vertices   	(list Points
 					    (368, 942)
 					    (368, 819))
 					line_style 	0
-					label      	(object SegLabel @569
-					    Parent_View 	@568
+					label      	(object SegLabel @578
+					    Parent_View 	@577
 					    location   	(392, 864)
 					    font       	(object Font
 						size       	10
@@ -13630,7 +13814,7 @@
 					    pctDist    	0.634146
 					    height     	24
 					    orientation 	1))))
-			    (object ClassView "Class" "Logical View::ThietKeMayATM::GiaoDich" @570
+			    (object ClassView "Class" "Logical View::ThietKeMayATM::GiaoDich" @579
 				ShowCompartmentStereotypes 	TRUE
 				IncludeAttribute 	TRUE
 				IncludeOperation 	TRUE
@@ -13645,7 +13829,7 @@
 				    color      	0
 				    default_color 	TRUE)
 				label      	(object ItemLabel
-				    Parent_View 	@570
+				    Parent_View 	@579
 				    location   	(1344, 1104)
 				    fill_color 	13434879
 				    nlines     	1
@@ -13657,7 +13841,7 @@
 				fill_color 	13434879
 				quidu      	"584775C30354"
 				compartment 	(object Compartment
-				    Parent_View 	@570
+				    Parent_View 	@579
 				    location   	(1344, 1165)
 				    font       	(object Font
 					size       	10
@@ -13678,14 +13862,14 @@
 				height     	536
 				annotation 	8
 				autoResize 	TRUE)
-			    (object AssociationViewNew "$UNNAMED$76" @571
+			    (object AssociationViewNew "$UNNAMED$76" @580
 				location   	(977, 1360)
 				stereotype 	TRUE
 				line_color 	3342489
 				quidu      	"584779F700BC"
 				roleview_list 	(list RoleViews
-				    (object RoleView "$UNNAMED$77" @572
-					Parent_View 	@571
+				    (object RoleView "$UNNAMED$77" @581
+					Parent_View 	@580
 					location   	(609, 0)
 					font       	(object Font
 					    size       	10
@@ -13699,14 +13883,14 @@
 					stereotype 	TRUE
 					line_color 	3342489
 					quidu      	"584779F701E9"
-					client     	@571
-					supplier   	@570
+					client     	@580
+					supplier   	@579
 					vertices   	(list Points
 					    (977, 1360)
 					    (1334, 1360))
 					line_style 	0
-					label      	(object SegLabel @573
-					    Parent_View 	@572
+					label      	(object SegLabel @582
+					    Parent_View 	@581
 					    location   	(1298, 1414)
 					    font       	(object Font
 						size       	10
@@ -13726,8 +13910,8 @@
 					    pctDist    	0.900000
 					    height     	54
 					    orientation 	1))
-				    (object RoleView "$UNNAMED$78" @574
-					Parent_View 	@571
+				    (object RoleView "$UNNAMED$78" @583
+					Parent_View 	@580
 					location   	(609, 0)
 					font       	(object Font
 					    size       	10
@@ -13741,14 +13925,14 @@
 					stereotype 	TRUE
 					line_color 	3342489
 					quidu      	"584779F701EB"
-					client     	@571
-					supplier   	@564
+					client     	@580
+					supplier   	@573
 					vertices   	(list Points
 					    (977, 1360)
 					    (620, 1360))
 					line_style 	0
-					label      	(object SegLabel @575
-					    Parent_View 	@574
+					label      	(object SegLabel @584
+					    Parent_View 	@583
 					    location   	(656, 1414)
 					    font       	(object Font
 						size       	10
@@ -13778,7 +13962,7 @@
 		origin_x   	0
 		origin_y   	0
 		items      	(list diagram_item_list
-		    (object CategoryView "Logical View::java" @576
+		    (object CategoryView "Logical View::java" @585
 			location   	(208, 272)
 			font       	(object Font
 			    size       	10
@@ -13790,7 +13974,7 @@
 			    color      	0
 			    default_color 	TRUE)
 			label      	(object ItemLabel
-			    Parent_View 	@576
+			    Parent_View 	@585
 			    location   	(64, 188)
 			    nlines     	2
 			    max_width  	288
@@ -13802,7 +13986,7 @@
 			quidu      	"39C92661003B"
 			width      	300
 			height     	180)
-		    (object CategoryView "Logical View::javax" @577
+		    (object CategoryView "Logical View::javax" @586
 			location   	(656, 272)
 			font       	(object Font
 			    size       	10
@@ -13814,7 +13998,7 @@
 			    color      	0
 			    default_color 	TRUE)
 			label      	(object ItemLabel
-			    Parent_View 	@577
+			    Parent_View 	@586
 			    location   	(512, 188)
 			    nlines     	2
 			    max_width  	288
@@ -13826,7 +14010,7 @@
 			quidu      	"39C926610018"
 			width      	300
 			height     	180)
-		    (object CategoryView "Logical View::org" @578
+		    (object CategoryView "Logical View::org" @587
 			location   	(1104, 272)
 			font       	(object Font
 			    size       	10
@@ -13838,7 +14022,7 @@
 			    color      	0
 			    default_color 	TRUE)
 			label      	(object ItemLabel
-			    Parent_View 	@578
+			    Parent_View 	@587
 			    location   	(960, 188)
 			    nlines     	2
 			    max_width  	288
@@ -13859,7 +14043,7 @@
 		origin_x   	0
 		origin_y   	0
 		items      	(list diagram_item_list
-		    (object NoteView @579
+		    (object NoteView @588
 			location   	(224, 624)
 			font       	(object Font
 			    size       	10
@@ -13874,7 +14058,7 @@
 			fill_color 	12632256
 			width      	300
 			height     	132)
-		    (object NoteView @580
+		    (object NoteView @589
 			location   	(704, 624)
 			font       	(object Font
 			    size       	10
@@ -13889,7 +14073,7 @@
 			fill_color 	8421631
 			width      	300
 			height     	132)
-		    (object NoteView @581
+		    (object NoteView @590
 			location   	(1200, 624)
 			font       	(object Font
 			    size       	10
@@ -13904,7 +14088,7 @@
 			fill_color 	12615680
 			width      	300
 			height     	132)
-		    (object NoteView @582
+		    (object NoteView @591
 			location   	(1664, 624)
 			font       	(object Font
 			    size       	10
@@ -13919,7 +14103,7 @@
 			fill_color 	16777215
 			width      	300
 			height     	132)
-		    (object Label @583
+		    (object Label @592
 			location   	(81, 369)
 			font       	(object Font
 			    size       	12
@@ -13934,7 +14118,7 @@
 			max_width  	1163
 			justify    	1
 			label      	"J2EE: Java 2 Platform, Enterprise Edition - v 1.2.1")
-		    (object Label @584
+		    (object Label @593
 			location   	(96, 608)
 			font       	(object Font
 			    size       	10
@@ -13949,7 +14133,7 @@
 			max_width  	268
 			justify    	1
 			label      	"Abstract Class")
-		    (object Label @585
+		    (object Label @594
 			location   	(592, 608)
 			font       	(object Font
 			    size       	10
@@ -13964,7 +14148,7 @@
 			max_width  	225
 			justify    	1
 			label      	"Final Class")
-		    (object Label @586
+		    (object Label @595
 			location   	(1104, 608)
 			font       	(object Font
 			    size       	10
@@ -13979,7 +14163,7 @@
 			max_width  	206
 			justify    	1
 			label      	"Interface")
-		    (object Label @587
+		    (object Label @596
 			location   	(1552, 608)
 			font       	(object Font
 			    size       	10
